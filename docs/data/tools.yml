@@ -3111,3 +3111,17 @@
     open-source: False
     destaque: False
     desativado: False
+-
+    id: 227
+    nome: "Terminômetro"
+    link: https://terminometro.com
+    github:
+    descrição: "Monitora as manchetes dos principais portais de notícias do Brasil em tempo real, medindo o grau de similaridade textual entre elas a cada 10 minutos. Permite identificar coincidências editoriais, padrões de cobertura e homogeneização de manchetes ao longo do dia."
+    categoria:
+        - Base de Dados
+        - Análise
+    plataforma:
+        - Web
+    open-source: False
+    destaque: False
+    desativado: False
