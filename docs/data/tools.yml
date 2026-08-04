@@ -2110,3 +2110,16 @@
     open-source: False
     destaque: False
     desativado: False
+-
+    id: 154
+    nome: "Metadata Remover"
+    link: https://metadataremover.ai/metadata-viewer
+    github: 
+    descrição: "Visualiza metadados EXIF, GPS, XMP, IPTC e campos de IA em imagens JPG, PNG e WebP diretamente no navegador, sem upload ou cadastro."
+    categoria:
+        - Análise
+    plataforma:
+        - Web
+    open-source: False
+    destaque: False
+    desativado: False
