@@ -2110,3 +2110,16 @@
     open-source: False
     destaque: False
     desativado: False
+-
+    id: 154
+    nome: "Dado Bruto"
+    link: https://dadobruto.com
+    github: 
+    descrição: "O dado público do Brasil está espalhado em dezenas de órgãos. O Dado Bruto junta os números oficiais numa página clara, do país aos 27 estados e aos 5.571 municípios, com fonte e data em cada número, gráficos e CSV."
+    categoria:
+        - Extração
+    plataforma:
+        - Web
+    open-source: False
+    destaque: False
+    desativado: False
