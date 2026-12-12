@@ -3111,3 +3111,17 @@
     open-source: False
     destaque: False
     desativado: False
+-
+    id: 227
+    nome: "Observatório de Taxas"
+    link: https://observatoriodetaxas.tec.br
+    github: https://github.com/iosbilario/observatorio-taxas
+    descrição: "Indicadores econômicos oficiais do Brasil (Selic, IPCA, dólar PTAX, Boletim Focus) com fonte e data de cada número, histórico desde 2015, dados abertos em JSON e CSV e gráficos incorporáveis."
+    categoria:
+        - Base de Dados
+        - Visualização
+    plataforma:
+        - Web
+    open-source: True
+    destaque: False
+    desativado: False
