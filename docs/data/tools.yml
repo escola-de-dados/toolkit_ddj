@@ -3111,3 +3111,16 @@
     open-source: False
     destaque: False
     desativado: False
+-
+    id: 227
+    nome: "TrustLens"
+    link: https://trustlens.camillodantas.com
+    github:
+    descrição: "Verificador gratuito que confronta uma informação com o órgão oficial responsável e mostra trecho exato, link e data da consulta ao lado do veredito; sem evidência na base, responde evidência insuficiente. Piloto pré-receita, 31 registros em 4 bases oficiais (Brasil, EUA, Japão e Espanha), interface PT/EN/ES/JA, motor determinístico e IA só assistiva."
+    categoria:
+        - Análise
+    plataforma:
+        - Web
+    open-source: False
+    destaque: False
+    desativado: False
